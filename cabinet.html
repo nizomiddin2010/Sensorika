@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaxsiy kabinet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="cabinet-body">
+    <div class="cabinet-layout">
+      <aside class="cabinet-sidebar" id="cabinetSidebar">
+        <a class="cabinet-logo" href="index.html">
+          <span class="cabinet-logo__mark">S</span>
+          <span class="cabinet-logo__text">Sensorika</span>
+        </a>
+
+        <nav class="cabinet-nav" aria-label="Kabinet bo'limlari">
+          <a class="cabinet-nav__item active" href="#">
+            <span class="cabinet-nav__icon">O</span>
+            <span>Shaxsiy kabinet</span>
+          </a>
+          <a class="cabinet-nav__item" href="#">
+            <span class="cabinet-nav__icon">D</span>
+            <span>Darslar</span>
+          </a>
+          <a class="cabinet-nav__item" href="#">
+            <span class="cabinet-nav__icon">M</span>
+            <span>Materiallarim</span>
+          </a>
+        </nav>
+
+        <div class="cabinet-app-card">
+          <strong>Mobil ilova</strong>
+          <p>Telefon orqali ham kabinetga kirish uchun ilovani yuklab oling.</p>
+          <a href="#">Yuklab olish</a>
+        </div>
+      </aside>
+
+      <div class="cabinet-main">
+        <header class="cabinet-topbar">
+          <button class="cabinet-menu-button" type="button" aria-label="Menyu" id="cabinetMenuButton">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="cabinet-topbar__actions">
+            <button class="login-submit admin-panel__add-btn hidden" type="button" id="adminAddStudentBtn">O'quvchi qo'shish</button>
+            <a class="cabinet-admin-link hidden" href="#adminPanel" id="adminPanelLink">Admin Panel</a>
+            <a class="cabinet-school-btn" href="#" id="cabinetSchoolBtn">Maktabga murojaat</a>
+            <div class="cabinet-user-menu">
+              <div class="cabinet-profile">
+                <div class="cabinet-profile__avatar" id="cabinetAvatar">A</div>
+                <div class="cabinet-profile__info">
+                  <strong id="cabinetName">Abdunazarov Nizomiddin</strong>
+                  <span id="cabinetPhone">+998 90 123 45 67</span>
+                </div>
+              </div>
+              <button class="cabinet-user-menu__toggle" type="button" id="userMenuToggle" aria-label="Foydalanuvchi menyusi">
+                &gt;
+              </button>
+              <div class="cabinet-quick-actions" id="cabinetQuickActions">
+                <button class="cabinet-action-btn" type="button" id="openProfileBtn">Profil</button>
+                <button class="cabinet-action-btn" type="button" id="openPasswordBtn">Parolni o'zgartirish</button>
+                <button class="cabinet-action-btn cabinet-action-btn--danger" type="button" id="logoutBtn">Chiqish</button>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <main class="cabinet-content">
+          <section class="cabinet-balance" id="cabinetBalanceSection">
+            <div>
+              <h1>Balans: 323 076,92 so'm</h1>
+              <p>To'lovlar, davomad va o'quv holati shu sahifada ko'rinadi.</p>
+            </div>
+            <div class="cabinet-balance__links">
+              <a href="#">Hisob va to'lovlar</a>
+              <a href="#">Kirim-chiqimlar</a>
+            </div>
+          </section>
+
+          <section class="cabinet-alert" id="cabinetAlertSection">
+            <span class="cabinet-alert__icon">!</span>
+            <p>Eng yaqin dars ertaga 18:30 da 3-qavat, 12-xonada bo'lib o'tadi.</p>
+          </section>
+
+          <div class="cabinet-grid" id="cabinetGridSection">
+            <section class="dashboard-card dashboard-card--wide">
+              <div class="dashboard-card__header dashboard-card__header--blue">
+                <h2>Yaqinlashayotgan darslar</h2>
+              </div>
+
+              <div class="schedule-table">
+                <div class="schedule-table__head">
+                  <span>Sana</span>
+                  <span>Uyga vazifa</span>
+                  <span>Guruh / Ustoz</span>
+                </div>
+
+                <div class="schedule-table__row">
+                  <span>26.03</span>
+                  <span>Landing page maketi va responsiv qism</span>
+                  <span>Frontend-58 / Egamov Nurmuhammad</span>
+                </div>
+                <div class="schedule-table__row">
+                  <span>28.03</span>
+                  <span>JavaScript event va modal oynalar</span>
+                  <span>Frontend-58 / Egamov Nurmuhammad</span>
+                </div>
+                <div class="schedule-table__row">
+                  <span>31.03</span>
+                  <span>Portfolio sahifasi va animatsiyalar</span>
+                  <span>Frontend-58 / Egamov Nurmuhammad</span>
+                </div>
+                <div class="schedule-table__row">
+                  <span>02.04</span>
+                  <span>API dan ma'lumot olib kartalarda chiqarish</span>
+                  <span>Frontend-58 / Egamov Nurmuhammad</span>
+                </div>
+              </div>
+
+              <div class="dashboard-card__footer">
+                <a href="#">To'liq jadval</a>
+                <a href="#">Vazifalar arxivi</a>
+              </div>
+            </section>
+
+            <aside class="dashboard-card dashboard-card--calendar">
+              <div class="dashboard-card__header dashboard-card__header--violet">
+                <h2>Dars jadvali</h2>
+              </div>
+
+              <div class="calendar-box">
+                <div class="calendar-box__top">
+                  <button type="button">&lsaquo;</button>
+                  <strong>Mart 2026</strong>
+                  <button type="button">&rsaquo;</button>
+                </div>
+
+                <div class="calendar-grid calendar-grid--weekdays">
+                  <span>Du</span>
+                  <span>Se</span>
+                  <span>Ch</span>
+                  <span>Pa</span>
+                  <span>Ju</span>
+                  <span>Sh</span>
+                  <span>Ya</span>
+                </div>
+
+                <div class="calendar-grid calendar-grid--days">
+                  <span class="muted">23</span>
+                  <span class="day day--done">24</span>
+                  <span class="muted">25</span>
+                  <span class="day day--done">26</span>
+                  <span class="muted">27</span>
+                  <span class="day day--done">28</span>
+                  <span class="muted">1</span>
+                  <span class="muted">2</span>
+                  <span class="day day--done">3</span>
+                  <span class="muted">4</span>
+                  <span class="day day--done">5</span>
+                  <span class="muted">6</span>
+                  <span class="day day--missed">7</span>
+                  <span class="muted">8</span>
+                  <span class="muted">9</span>
+                  <span class="day day--done">10</span>
+                  <span class="muted">11</span>
+                  <span class="day day--done">12</span>
+                  <span class="muted">13</span>
+                  <span class="day day--missed">14</span>
+                  <span class="muted">15</span>
+                  <span class="muted">16</span>
+                  <span class="day day--done">17</span>
+                  <span class="muted">18</span>
+                  <span class="day day--done">19</span>
+                  <span class="muted">20</span>
+                  <span class="day day--missed">21</span>
+                  <span class="muted">22</span>
+                  <span class="muted">23</span>
+                  <span class="day day--done">24</span>
+                  <span class="day day--future">25</span>
+                  <span class="day day--future">26</span>
+                  <span class="muted">27</span>
+                  <span class="day day--planned">28</span>
+                  <span class="muted">29</span>
+                  <span class="muted">30</span>
+                  <span class="day day--planned">31</span>
+                  <span class="muted">1</span>
+                  <span class="day day--planned">2</span>
+                  <span class="muted">3</span>
+                  <span class="day day--planned">4</span>
+                  <span class="muted">5</span>
+                </div>
+
+                <div class="calendar-legend">
+                  <span><i class="legend legend--planned"></i> Kelajak</span>
+                  <span><i class="legend legend--done"></i> Qatnashgan</span>
+                  <span><i class="legend legend--missed"></i> Qoldirilgan</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <section class="dashboard-card results-card" id="cabinetResultsSection">
+            <div class="dashboard-card__header dashboard-card__header--navy">
+              <h2>Natijalar</h2>
+            </div>
+
+            <div class="results-chart">
+              <div class="results-chart__bar" style="--value: 70%;">
+                <span>70%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 65%;">
+                <span>65%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 100%;">
+                <span>100%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 100%;">
+                <span>100%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 90%;">
+                <span>90%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 100%;">
+                <span>100%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 60%;">
+                <span>60%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 70%;">
+                <span>70%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 70%;">
+                <span>70%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 90%;">
+                <span>90%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 90%;">
+                <span>90%</span>
+              </div>
+              <div class="results-chart__bar" style="--value: 90%;">
+                <span>90%</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="dashboard-card admin-panel hidden" id="adminPanel">
+            <div class="dashboard-card__header dashboard-card__header--blue">
+              <h2>Admin Panel</h2>
+            </div>
+            <div class="admin-panel__body">
+              <p class="admin-panel__text">
+                Registratsiyadan o'tgan foydalanuvchilar shu yerda ko'rinadi.
+              </p>
+              <div class="registrations-list admin-registrations-list" id="adminRegistrationsList">
+                <p class="auth-card__hint">Hozircha registratsiyalar yo'q.</p>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div class="modal" id="profileModal">
+      <div class="modal__card cabinet-modal-card">
+        <button class="modal__close" type="button" id="profileClose" aria-label="Yopish">x</button>
+        <h2>Profil ma'lumotlari</h2>
+        <div class="cabinet-detail-list">
+          <div class="cabinet-detail-item">
+            <span>Ism</span>
+            <strong id="profileName">Foydalanuvchi</strong>
+          </div>
+          <div class="cabinet-detail-item">
+            <span>Telefon</span>
+            <strong id="profilePhone">+998 00 000 00 00</strong>
+          </div>
+          <div class="cabinet-detail-item">
+            <span>Login</span>
+            <strong id="profileLogin">login</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="passwordModal">
+      <div class="modal__card cabinet-modal-card">
+        <button class="modal__close" type="button" id="passwordClose" aria-label="Yopish">x</button>
+        <h2>Parolni o'zgartirish</h2>
+        <form class="login-form" id="passwordForm">
+          <label>
+            <span>Hozirgi parol</span>
+            <input type="password" id="currentPassword" placeholder="Hozirgi parol" required />
+          </label>
+          <label>
+            <span>Yangi parol</span>
+            <input type="password" id="newPassword" placeholder="Yangi parol" required />
+          </label>
+          <button type="submit" class="login-submit">Saqlash</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="modal" id="adminStudentModal">
+      <div class="modal__card cabinet-modal-card">
+        <button class="modal__close" type="button" id="adminStudentClose" aria-label="Yopish">x</button>
+        <h2>Yangi o'quvchi qo'shish</h2>
+        <form class="login-form" id="adminStudentForm">
+          <label>
+            <span>Ismi</span>
+            <input type="text" id="adminStudentName" placeholder="O'quvchi ismi" required />
+          </label>
+          <label>
+            <span>Guruhi</span>
+            <input type="text" id="adminStudentGroup" placeholder="Masalan: FRONT-END" required />
+          </label>
+          <label>
+            <span>Gruppa nomeri</span>
+            <input type="text" id="adminStudentGroupNumber" placeholder="Masalan: 58" required />
+          </label>
+          <button type="submit" class="login-submit">Saqlash</button>
+        </form>
+        <p class="auth-card__hint hidden" id="adminStudentCreatedHint"></p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

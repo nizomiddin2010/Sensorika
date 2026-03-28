@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kirish</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .signup-auth-body {
+        min-height: 100vh;
+        background-color: #091325 !important;
+        background-image:
+          linear-gradient(rgba(8, 16, 32, 0.18), rgba(8, 16, 32, 0.28)),
+          url("1.jpg?v=3") !important;
+        background-position: center center !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed;
+      }
+
+      .signup-auth-card {
+        background: rgba(255, 255, 255, 0.93);
+        border: 1px solid rgba(255, 255, 255, 0.68);
+        box-shadow: 0 30px 80px rgba(9, 18, 36, 0.35);
+        backdrop-filter: blur(6px);
+      }
+    </style>
+  </head>
+  <body class="auth-body signup-auth-body">
+    <div class="auth-page">
+      <div class="auth-card signup-auth-card">
+        <a class="auth-back" href="index.html">Bosh sahifaga qaytish</a>
+        <h1>Kirish</h1>
+        <p class="auth-card__text">
+          O'quvchi uchun yangi akkaunt oching. Ism, telefon, login va parolni kiriting.
+        </p>
+
+        <form class="login-form auth-form" id="loginForm">
+          <label>
+            <span>Ism familiya</span>
+            <input type="text" id="registerName" placeholder="Ism familiyangiz" required />
+          </label>
+          <label>
+            <span>Telefon raqam</span>
+            <input type="tel" id="loginUser" placeholder="+998 90 123 45 67" required />
+          </label>
+          <label>
+            <span>Login</span>
+            <input type="text" id="registerLogin" placeholder="Login yarating" required />
+          </label>
+          <label>
+            <span>Parol</span>
+            <input type="password" id="loginPassword" placeholder="Parol" required />
+          </label>
+          <button type="submit" class="login-submit">Kirish</button>
+        </form>
+
+        <p class="auth-card__hint">
+          Akkauntingiz bormi? <a class="auth-inline-link" href="cabinet-login.html">Shaxsiy Kabinet</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

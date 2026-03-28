@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sensorika academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container">
+          <div class="navbar">
+            <a class="brand" href="#top">
+              <span class="brand__mark">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
+              <div class="brand__text">
+                <strong>SENSORIKA</strong>
+                <small>digital academy</small>
+              </div>
+            </a>
+
+            <nav class="nav-menu" aria-label="Asosiy menu">
+              <a href="#top">Bosh Sahifa</a>
+              <div class="nav-dropdown">
+                <a href="#students">Kurslar <span>+</span></a>
+                <div class="nav-dropdown__menu">
+                  <a href="#students">Frontend kursi</a>
+                  <a href="#students">Backend kursi</a>
+                  <a href="#students">Grafik dizayn</a>
+                </div>
+              </div>
+              <div class="nav-dropdown">
+                <a href="#students">Neyrotarmoqlar <span>+</span></a>
+                <div class="nav-dropdown__menu">
+                  <a href="#students">AI basics</a>
+                  <a href="#students">Prompt engineering</a>
+                  <a href="#students">Chatbot yaratish</a>
+                </div>
+              </div>
+              <div class="nav-dropdown">
+                <a href="#students">Kasblar <span>+</span></a>
+                <div class="nav-dropdown__menu">
+                  <a href="#students">Web dasturchi</a>
+                  <a href="#students">Mobil dasturchi</a>
+                  <a href="#students">SMM mutaxassis</a>
+                </div>
+              </div>
+              <div class="nav-dropdown">
+                <a href="#students">Bitiruvchilar <span>+</span></a>
+                <div class="nav-dropdown__menu">
+                  <a href="#students">Python bitiruvchilari</a>
+                  <a href="#students">Front-End bitiruvchilari</a>
+                  <a href="#students">Grafik dizayn</a>
+                </div>
+              </div>
+              <div class="nav-dropdown">
+                <a href="#footer">Menyu <span>+</span></a>
+                <div class="nav-dropdown__menu">
+                  <a href="#top">Yangiliklar</a>
+                  <a href="#footer">Bog'lanish</a>
+                  <a href="cabinet-login.html">Shaxsiy kabinet</a>
+                </div>
+              </div>
+              <div class="nav-dropdown">
+                <a href="#footer">Filiallar <span>+</span></a>
+                <div class="nav-dropdown__menu">
+                  <a href="#footer">Toshkent</a>
+                  <a href="#footer">Samarqand</a>
+                  <a href="#footer">Andijon</a>
+                </div>
+              </div>
+            </nav>
+
+            <div class="nav-actions">
+              <a class="register-link" href="kirish.html">Kirish</a>
+              <button class="icon-button" type="button" aria-label="Tungi rejim" id="themeToggle">
+                <span class="moon"></span>
+              </button>
+              <button class="icon-button" type="button" aria-label="Qidirish" id="searchToggle">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13Zm0-2a8.5 8.5 0 1 1 5.33 15.12l4.52 4.53-1.41 1.41-4.53-4.52A8.5 8.5 0 0 1 10.5 2Z"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <button class="menu-toggle" type="button" aria-label="Menu" id="menuToggle">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div class="mobile-panel" id="mobilePanel">
+        <nav class="mobile-menu" aria-label="Mobil menu">
+          <a href="#top">Bosh Sahifa</a>
+          <a href="#students">Kurslar</a>
+          <a href="#students">Neyrotarmoqlar</a>
+          <a href="#students">Kasblar</a>
+          <a href="cabinet-login.html">Shaxsiy kabinet</a>
+          <a href="kirish.html">Kirish</a>
+          <a href="#footer">Filiallar</a>
+        </nav>
+      </div>
+
+      <div class="search-panel" id="searchPanel">
+        <div class="search-panel__box">
+          <label class="search-panel__label" for="studentSearch">Bitiruvchini qidirish</label>
+          <div class="search-panel__row">
+            <input id="studentSearch" type="text" placeholder="Ism yoki familiya yozing" />
+            <button type="button" id="studentSearchBtn">Topish</button>
+          </div>
+        </div>
+      </div>
+
+      <main>
+        <section class="hero-section" id="top">
+          <div class="hero-grid"></div>
+          <div class="container hero">
+            <div class="hero__content">
+              <span class="hero__eyebrow">SENSORIKA AI AKADEMIYASI</span>
+              <h1>
+                <span class="hero__quote">"SENSORIKA"</span>
+                <span class="hero__line hero__line--green">Sun'iy intellekt</span>
+                <span class="hero__line hero__line--gold">Akademiyasi</span>
+              </h1>
+              <p class="hero__lead">
+                Kelajak texnologiyalarini o'zbek tilida puxta o'rganing. Sun'iy intellekt,
+                zamonaviy kasblar, real loyihalar va bitiruvchilar bazasi bitta sahifada jamlandi.
+              </p>
+              <div class="hero__actions">
+                <a class="hero__primary" href="kirish.html">Ro'yxatdan O'tish</a>
+                <a class="hero__secondary" href="cabinet-login.html">
+                  <span class="hero__play">▶</span>
+                  Kirish so'zi
+                </a>
+              </div>
+            </div>
+
+            <div class="hero__visual" aria-hidden="true">
+              <div class="hero-badge">AI</div>
+              <div class="hero-orbit hero-orbit--one"></div>
+              <div class="hero-orbit hero-orbit--two"></div>
+              <img
+                class="hero-robot"
+                src="https://sensorika.academy/templates/academy/images/banner2.png"
+                alt="AI robot"
+              />
+              <div class="hero-sticker">
+                <span class="hero-sticker__ai">AI</span>
+                <span class="hero-sticker__check">✓</span>
+              </div>
+              <div class="hero-core">
+                <div class="hero-core__ring"></div>
+                <div class="hero-core__ring hero-core__ring--inner"></div>
+                <div class="hero-core__dot"></div>
+              </div>
+              <div class="hero-chip hero-chip--right">AI</div>
+            </div>
+          </div>
+          <div class="hero-wave" aria-hidden="true"></div>
+        </section>
+
+        <section class="students-section" id="students">
+          <div class="container">
+            <div class="cards-grid" id="studentsGrid"></div>
+
+            <div class="section-bottom">
+              <p>Bitiruvchilar ro'yxati bazadagi ma'lumotlar asosida ko'rsatiladi.</p>
+              <button type="button" class="outline-btn" id="loadMoreStudentsBtn">Yana ko'rish</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="footer">
+        <div class="container footer-row">
+          <p>Sensorika academy. Zamonaviy kasblar va raqamli ko'nikmalar markazi.</p>
+          <a href="#top">Barcha kurslar</a>
+        </div>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <a class="help-fab" href="#footer" aria-label="Yordam markazi">
+      <span class="help-fab__icon">+</span>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
